@@ -1,5 +1,5 @@
 # =====================================================================
-# Paperless-ngx v3.4.1 (GPL-3.0) HERMETIC OFFLINE BUILD. --network=none.
+# Paperless-ngx v3.5.1 (GPL-3.0) HERMETIC OFFLINE BUILD. --network=none.
 # Reassembles the vendored built filesystem onto the PINNED public ubuntu:24.04 base.
 # =====================================================================
 # CPython 3.12.16 COMPILED HERE, offline (--network=none), from python.org's tarball (sha256 re-checked) and
@@ -56,10 +56,15 @@ ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
 # the set a generated kit carries (gen_dockerfile.label_lines). Written by scripts/kit_migrations.py;
 # scripts/retarget.py re-renders it with every retarget. Never edit it by hand.
 LABEL org.opencontainers.image.title="Paperless-ngx"
-LABEL org.opencontainers.image.version="v3.4.1-CE-ubuntu24.04-r5"
+LABEL org.opencontainers.image.version="v3.5.1-CE-ubuntu24.04-r1"
 LABEL org.opencontainers.image.licenses="GPL-3.0-only"
-LABEL org.opencontainers.image.source="https://github.com/paperless-ngx/paperless-ngx"
+LABEL org.opencontainers.image.source="https://github.com/readystack-dev/paperlessngx"
 LABEL org.opencontainers.image.description="Paperless-ngx — the GPL-3.0 open-source document management system (Django)."
-LABEL org.opencontainers.image.vendor="paperless-ngx"
-LABEL org.opencontainers.image.revision="b67cfdf3fdfcde4883c4ac136c8545835f679d21"
+LABEL org.opencontainers.image.vendor="ReadyStack.dev"
+LABEL org.opencontainers.image.revision="35b0439195bbdb87a6d519152e6782abe0720c3b"
+LABEL readystack.upstream.source="https://github.com/paperless-ngx/paperless-ngx"
+LABEL org.opencontainers.image.url="https://readystack.dev/products/paperlessngx"
+LABEL org.opencontainers.image.documentation="https://github.com/readystack-dev/paperlessngx#readme"
+LABEL org.opencontainers.image.authors="ReadyStack <contact@readystack.dev>"
+LABEL readystack.upstream.vendor="paperless-ngx"
 # <<< readystack OCI labels

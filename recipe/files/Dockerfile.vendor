@@ -1,5 +1,5 @@
 # =====================================================================
-# Paperless-ngx v3.4.1 (GPL-3.0) VENDOR build — mirrors upstream's 3-stage build:
+# Paperless-ngx v3.5.1 (GPL-3.0) VENDOR build — mirrors upstream's 3-stage build:
 #  (1) clone source, (2) Angular frontend via pnpm (throwaway, zero runtime footprint),
 #  (3) Python venv (uv export postgres+webserver -> pip install -c constraints for CVE bumps),
 #  (4) LEAN Ubuntu 24.04 runtime (CPython compiled from source against Ubuntu's libraries): OCR system deps (eng-only,
@@ -11,9 +11,9 @@
 ARG NODE_TAG=22-trixie-slim
 # the tag's index digest on Docker Hub, read 2026-11-02 (Hub API last_updated 2026-10-28)
 ARG NODE_DIGEST=sha256:2117f713a417f3aff682ac8f5bc2ebbdf1beed51f36e67ab1e0fd3866b6d2d8f
-ARG PAPERLESS_VERSION=3.4.1
-# The tag must resolve to this commit (tag v3.4.1, 2026-10-31T05:20:31Z): a moved tag fails the build.
-ARG PAPERLESS_COMMIT=b67cfdf3fdfcde4883c4ac136c8545835f679d21
+ARG PAPERLESS_VERSION=3.5.1
+# The tag must resolve to this commit (tag v3.5.1, 2026-11-18T05:05:28Z): a moved tag fails the build.
+ARG PAPERLESS_COMMIT=35b0439195bbdb87a6d519152e6782abe0720c3b
 
 # alpine/git 2.54.0 by its index digest (Docker Hub's registry, read 2026-11-02): only a git client for the clone below;
 # the tag and the commit check below pin the source, the digest pins the client that fetched it.
@@ -27,7 +27,7 @@ RUN git clone --depth 1 --branch v${PAPERLESS_VERSION} https://github.com/paperl
 FROM node:${NODE_TAG}@${NODE_DIGEST} AS frontend
 COPY --from=src /src/src-ui /src/src-ui
 WORKDIR /src/src-ui
-# v3.1.3 declares packageManager pnpm@11.15.1 and ships Angular 22; the 2.20-era pins
+# v3.1.3 through v3.5.1 declare packageManager pnpm@11.15.1 and ship Angular 22; the 2.20-era pins
 # (Node 20 + pnpm 10.17.1) fail the frontend build with ERR_UNKNOWN_BUILTIN_MODULE.
 RUN corepack enable && corepack prepare pnpm@11.15.1 --activate \
  && pnpm install --frozen-lockfile \
@@ -96,10 +96,10 @@ COPY --from=src /src/pyproject.toml /src/uv.lock ./
 COPY constraints.txt ./constraints.txt
 RUN python -m venv /opt/venv
 ENV PATH=/opt/venv/bin:$PATH
-# uv 0.13.6, PyPI's newest release on 2026-11-02 (published 2026-10-27) and, by date, the uv the 2026-11-01 release's vendor
-# stage installed (until then this line named no version); upstream v3.4.1's Dockerfile builds with uv 0.13.5. pip
-# checks the wheel against the sha256 PyPI's index lists for it.
-RUN pip install "uv==0.13.6" \
+# uv 0.13.7, the uv upstream v3.5.1's Dockerfile builds with (ghcr.io/astral-sh/uv:0.13.7-python3.14-trixie-slim; v3.4.1
+# used 0.13.5, and this line named 0.13.6, PyPI's newest on 2026-11-02, from then until v3.5.1). It only runs `uv export`.
+# pip checks the wheel against the sha256 PyPI's index lists for it.
+RUN pip install "uv==0.13.7" \
  && uv export --no-dev --extra postgres --extra webserver --format requirements-txt -o requirements.txt \
  && : "v3 added torch~=2.13.0, which upstream sources from its own uv index" \
  && : "[[tool.uv.index]] pytorch-cpu -> https://download.pytorch.org/whl/cpu." \

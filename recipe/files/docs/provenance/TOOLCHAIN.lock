@@ -1,6 +1,13 @@
 {
+  "apt_refresh": [
+    {
+      "min_version": "2.6.1-2ubuntu0.7",
+      "package": "libexpat1",
+      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7; chain 1264's image was built before the fix, so its kit re-vendors"
+    }
+  ],
   "build_method": "source-rebuild-python",
-  "chain_id": 1246,
+  "chain_id": 1264,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -14,19 +21,19 @@
   "schema": "kitforge.toolchain_lock.v1",
   "slug": "paperlessngx",
   "source": {
-    "commit": "b67cfdf3fdfcde4883c4ac136c8545835f679d21",
-    "commit_epoch": 1793424031,
+    "commit": "35b0439195bbdb87a6d519152e6782abe0720c3b",
+    "commit_epoch": 1794978328,
     "python_runtime": {
       "provider": "ubuntu-source",
       "sha256": "b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
       "version": "3.12.16"
     },
     "python_version": "3.12",
-    "ref": "v3.4.1",
+    "ref": "v3.5.1",
     "repo": "https://github.com/paperless-ngx/paperless-ngx",
-    "source_date_epoch": 1795543328,
+    "source_date_epoch": 1795615695,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.4.1-CE-ubuntu24.04-r5 was cut (2026-11-24T18:02:08Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b67cfdf3fdfc, dated 2026-10-31T05:20:31Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v3.5.1-CE-ubuntu24.04-r1 was cut (2026-11-25T14:08:15Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 35b0439195bb, dated 2026-11-18T05:05:28Z (source.commit_epoch)."
   },
-  "version": "v3.4.1"
+  "version": "v3.5.1"
 }

@@ -2,8 +2,8 @@
   "schema": "kitforge.source_tree_hash.v1",
   "slug": "paperlessngx",
   "repo": "https://github.com/paperless-ngx/paperless-ngx",
-  "ref": "v3.4.1",
-  "commit": "b67cfdf3fdfcde4883c4ac136c8545835f679d21",
-  "tree_listing_sha256": "f0bda158ccfdec9da49c6c8e55f649135208b554b3653074858c364c3c3d0828",
-  "file_count": 1558
+  "ref": "v3.5.1",
+  "commit": "35b0439195bbdb87a6d519152e6782abe0720c3b",
+  "tree_listing_sha256": "9e55ff6a20ea8440e2fedce73c0dbe08e6a4523abd1c15119273105d35648ab2",
+  "file_count": 1584
 }

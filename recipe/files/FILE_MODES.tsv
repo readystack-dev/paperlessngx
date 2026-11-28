@@ -35,6 +35,7 @@
 664	docs/admin-guide/api-map.json
 775	docs/api-guide
 664	docs/api-guide/API_INTEGRATION_GUIDE.md
+664	docs/api-guide/API_INTEGRATION_GUIDE.md.command-transcripts.json
 775	docs/build
 664	docs/build/ISA_LEVELS.json
 775	docs/db-handbook
@@ -128,6 +129,7 @@
 775	docs/source-acquisition/source/.github/actions
 775	docs/source-acquisition/source/.github/actions/apt-install
 664	docs/source-acquisition/source/.github/actions/apt-install/action.yml
+664	docs/source-acquisition/source/.github/actions/apt-install/install.sh
 664	docs/source-acquisition/source/.github/dependabot.yml
 664	docs/source-acquisition/source/.github/labeler.yml
 664	docs/source-acquisition/source/.github/pull_request_template.md
@@ -156,6 +158,7 @@
 664	docs/source-acquisition/source/.prettierrc.js
 664	docs/source-acquisition/source/.pyrefly-baseline.json
 664	docs/source-acquisition/source/.yamlfmt
+664	docs/source-acquisition/source/AGENTS.md
 664	docs/source-acquisition/source/CODEOWNERS
 664	docs/source-acquisition/source/CODE_OF_CONDUCT.md
 664	docs/source-acquisition/source/CONTRIBUTING.md
@@ -177,7 +180,7 @@
 664	docs/source-acquisition/source/docker/compose/docker-compose.sqlite-tika.yml
 664	docs/source-acquisition/source/docker/compose/docker-compose.sqlite.yml
 664	docs/source-acquisition/source/docker/compose/test-nginx.conf
-664	docs/source-acquisition/source/docker/init-flow.drawio.png
+664	docs/source-acquisition/source/docker/init-flow.md
 775	docs/source-acquisition/source/docker/install_management_commands.sh
 775	docs/source-acquisition/source/docker/management_script.sh
 775	docs/source-acquisition/source/docker/rootfs
@@ -236,6 +239,7 @@
 775	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate
 775	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate/dependencies.d
 664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate/dependencies.d/init-migrations
+664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate/dependencies.d/init-tesseract-langs
 775	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate/run
 664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate/type
 664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-llmindex-migrate/up
@@ -256,6 +260,7 @@
 775	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index
 775	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index/dependencies.d
 664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index/dependencies.d/init-migrations
+664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index/dependencies.d/init-tesseract-langs
 775	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index/run
 664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index/type
 664	docs/source-acquisition/source/docker/rootfs/etc/s6-overlay/s6-rc.d/init-search-index/up
@@ -514,6 +519,10 @@
 664	docs/source-acquisition/source/src-ui/src/app/components/chat/chat/chat.component.spec.ts
 664	docs/source-acquisition/source/src-ui/src/app/components/chat/chat/chat.component.ts
 775	docs/source-acquisition/source/src-ui/src/app/components/common
+775	docs/source-acquisition/source/src-ui/src/app/components/common/bootstrap-icon
+664	docs/source-acquisition/source/src-ui/src/app/components/common/bootstrap-icon/bootstrap-icon.component.spec.ts
+664	docs/source-acquisition/source/src-ui/src/app/components/common/bootstrap-icon/bootstrap-icon.component.ts
+664	docs/source-acquisition/source/src-ui/src/app/components/common/bootstrap-icon/icons.ts
 775	docs/source-acquisition/source/src-ui/src/app/components/common/clearable-badge
 664	docs/source-acquisition/source/src-ui/src/app/components/common/clearable-badge/clearable-badge.component.html
 664	docs/source-acquisition/source/src-ui/src/app/components/common/clearable-badge/clearable-badge.component.scss
@@ -553,6 +562,10 @@
 664	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/rotate-confirm-dialog/rotate-confirm-dialog.component.scss
 664	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/rotate-confirm-dialog/rotate-confirm-dialog.component.spec.ts
 664	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/rotate-confirm-dialog/rotate-confirm-dialog.component.ts
+775	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/run-workflow-confirm-dialog
+664	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/run-workflow-confirm-dialog/run-workflow-confirm-dialog.component.html
+664	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/run-workflow-confirm-dialog/run-workflow-confirm-dialog.component.spec.ts
+664	docs/source-acquisition/source/src-ui/src/app/components/common/confirm-dialog/run-workflow-confirm-dialog/run-workflow-confirm-dialog.component.ts
 775	docs/source-acquisition/source/src-ui/src/app/components/common/custom-field-display
 664	docs/source-acquisition/source/src-ui/src/app/components/common/custom-field-display/custom-field-display.component.html
 664	docs/source-acquisition/source/src-ui/src/app/components/common/custom-field-display/custom-field-display.component.scss
@@ -1024,6 +1037,7 @@
 664	docs/source-acquisition/source/src-ui/src/app/components/with-permissions/with-permissions.component.ts
 775	docs/source-acquisition/source/src-ui/src/app/data
 664	docs/source-acquisition/source/src-ui/src/app/data/auditlog-entry.ts
+664	docs/source-acquisition/source/src-ui/src/app/data/bulk-operation.ts
 664	docs/source-acquisition/source/src-ui/src/app/data/correspondent.ts
 664	docs/source-acquisition/source/src-ui/src/app/data/custom-field-instance.ts
 664	docs/source-acquisition/source/src-ui/src/app/data/custom-field-query.ts
@@ -1182,6 +1196,8 @@
 664	docs/source-acquisition/source/src-ui/src/app/services/settings.service.ts
 664	docs/source-acquisition/source/src-ui/src/app/services/system-status.service.spec.ts
 664	docs/source-acquisition/source/src-ui/src/app/services/system-status.service.ts
+664	docs/source-acquisition/source/src-ui/src/app/services/task-notification.service.spec.ts
+664	docs/source-acquisition/source/src-ui/src/app/services/task-notification.service.ts
 664	docs/source-acquisition/source/src-ui/src/app/services/tasks.service.spec.ts
 664	docs/source-acquisition/source/src-ui/src/app/services/tasks.service.ts
 664	docs/source-acquisition/source/src-ui/src/app/services/toast.service.spec.ts
@@ -1197,6 +1213,8 @@
 664	docs/source-acquisition/source/src-ui/src/app/utils/color.ts
 664	docs/source-acquisition/source/src-ui/src/app/utils/custom-field-query-element.spec.ts
 664	docs/source-acquisition/source/src-ui/src/app/utils/custom-field-query-element.ts
+664	docs/source-acquisition/source/src-ui/src/app/utils/document-operation.spec.ts
+664	docs/source-acquisition/source/src-ui/src/app/utils/document-operation.ts
 664	docs/source-acquisition/source/src-ui/src/app/utils/filter-rules.spec.ts
 664	docs/source-acquisition/source/src-ui/src/app/utils/filter-rules.ts
 664	docs/source-acquisition/source/src-ui/src/app/utils/flatten-tags.spec.ts
@@ -1290,6 +1308,7 @@
 664	docs/source-acquisition/source/src-ui/src/test/mocks/pdfjs-legacy-build-pdf.ts
 664	docs/source-acquisition/source/src-ui/src/test/mocks/pdfjs-web-pdf_viewer.ts
 664	docs/source-acquisition/source/src-ui/src/theme.scss
+664	docs/source-acquisition/source/src-ui/src/typings.d.ts
 664	docs/source-acquisition/source/src-ui/tsconfig.app.json
 664	docs/source-acquisition/source/src-ui/tsconfig.json
 664	docs/source-acquisition/source/src-ui/tsconfig.spec.json
@@ -1302,6 +1321,7 @@
 664	docs/source-acquisition/source/src/documents/barcodes.py
 664	docs/source-acquisition/source/src/documents/bulk_download.py
 664	docs/source-acquisition/source/src/documents/bulk_edit.py
+664	docs/source-acquisition/source/src/documents/bulk_operations.py
 664	docs/source-acquisition/source/src/documents/caching.py
 664	docs/source-acquisition/source/src/documents/checks.py
 664	docs/source-acquisition/source/src/documents/classifier.py
@@ -1369,6 +1389,9 @@
 664	docs/source-acquisition/source/src/documents/migrations/0025_workflowaction_apply_ai_suggestions.py
 664	docs/source-acquisition/source/src/documents/migrations/0026_alter_document_archive_checksum_and_more.py
 664	docs/source-acquisition/source/src/documents/migrations/0027_documentbarcode.py
+664	docs/source-acquisition/source/src/documents/migrations/0028_replace_tag_tree_fields.py
+664	docs/source-acquisition/source/src/documents/migrations/0029_alter_workflowrun_type_alter_workflowtrigger_type.py
+664	docs/source-acquisition/source/src/documents/migrations/0030_note_format.py
 664	docs/source-acquisition/source/src/documents/migrations/__init__.py
 664	docs/source-acquisition/source/src/documents/models.py
 664	docs/source-acquisition/source/src/documents/parsers.py
@@ -1404,6 +1427,7 @@
 775	docs/source-acquisition/source/src/documents/static
 664	docs/source-acquisition/source/src/documents/static/base.css
 664	docs/source-acquisition/source/src/documents/static/bootstrap.min.css
+664	docs/source-acquisition/source/src/documents/tag_hierarchy.py
 664	docs/source-acquisition/source/src/documents/tasks.py
 775	docs/source-acquisition/source/src/documents/templates
 775	docs/source-acquisition/source/src/documents/templates/account
@@ -1572,6 +1596,7 @@
 664	docs/source-acquisition/source/src/documents/tests/test_api_workflows.py
 664	docs/source-acquisition/source/src/documents/tests/test_barcodes.py
 664	docs/source-acquisition/source/src/documents/tests/test_bulk_edit.py
+664	docs/source-acquisition/source/src/documents/tests/test_bulk_operations.py
 664	docs/source-acquisition/source/src/documents/tests/test_checks.py
 664	docs/source-acquisition/source/src/documents/tests/test_classifier.py
 664	docs/source-acquisition/source/src/documents/tests/test_consumer.py
@@ -1582,6 +1607,7 @@
 664	docs/source-acquisition/source/src/documents/tests/test_file_handling.py
 664	docs/source-acquisition/source/src/documents/tests/test_filepath_nfc.py
 664	docs/source-acquisition/source/src/documents/tests/test_filters.py
+664	docs/source-acquisition/source/src/documents/tests/test_glob_to_portable_regex.py
 664	docs/source-acquisition/source/src/documents/tests/test_management.py
 664	docs/source-acquisition/source/src/documents/tests/test_management_consumer.py
 664	docs/source-acquisition/source/src/documents/tests/test_management_exporter.py
@@ -1603,6 +1629,7 @@
 664	docs/source-acquisition/source/src/documents/tests/test_regex.py
 664	docs/source-acquisition/source/src/documents/tests/test_sanity_check.py
 664	docs/source-acquisition/source/src/documents/tests/test_share_link_bundles.py
+664	docs/source-acquisition/source/src/documents/tests/test_tag_adjacency.py
 664	docs/source-acquisition/source/src/documents/tests/test_tag_hierarchy.py
 664	docs/source-acquisition/source/src/documents/tests/test_task_signals.py
 664	docs/source-acquisition/source/src/documents/tests/test_tasks.py
@@ -1795,6 +1822,7 @@
 664	docs/source-acquisition/source/src/paperless/config.py
 664	docs/source-acquisition/source/src/paperless/consumers.py
 664	docs/source-acquisition/source/src/paperless/db_cache.py
+664	docs/source-acquisition/source/src/paperless/fields.py
 664	docs/source-acquisition/source/src/paperless/filters.py
 664	docs/source-acquisition/source/src/paperless/logging.py
 664	docs/source-acquisition/source/src/paperless/middleware.py
@@ -1915,6 +1943,7 @@
 664	docs/source-acquisition/source/src/paperless/tests/test_logging.py
 664	docs/source-acquisition/source/src/paperless/tests/test_migration_replace_skip_archive_file.py
 664	docs/source-acquisition/source/src/paperless/tests/test_network.py
+664	docs/source-acquisition/source/src/paperless/tests/test_obfuscated_password.py
 664	docs/source-acquisition/source/src/paperless/tests/test_ocr_config.py
 664	docs/source-acquisition/source/src/paperless/tests/test_parser_utils.py
 664	docs/source-acquisition/source/src/paperless/tests/test_registry.py
@@ -2055,9 +2084,9 @@
 755	vendored/paperlessngx-src/python
 644	vendored/paperlessngx-src/python/Python-3.12.16.tar.xz
 755	vendored/paperlessngx-src/python/debs
-644	vendored/paperlessngx-src/python/debs/binutils-common_2.42-4ubuntu2.10_amd64.deb
-644	vendored/paperlessngx-src/python/debs/binutils-x86-64-linux-gnu_2.42-4ubuntu2.10_amd64.deb
-644	vendored/paperlessngx-src/python/debs/binutils_2.42-4ubuntu2.10_amd64.deb
+644	vendored/paperlessngx-src/python/debs/binutils-common_2.42-4ubuntu2.11_amd64.deb
+644	vendored/paperlessngx-src/python/debs/binutils-x86-64-linux-gnu_2.42-4ubuntu2.11_amd64.deb
+644	vendored/paperlessngx-src/python/debs/binutils_2.42-4ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/build-essential_12.10ubuntu1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/bzip2_1.0.8-5.1ubuntu0.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb
@@ -2076,7 +2105,7 @@
 644	vendored/paperlessngx-src/python/debs/gcc_4%3a13.2.0-7ubuntu1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libasan8_14.2.0-4ubuntu2~24.04.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libatomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libbinutils_2.42-4ubuntu2.10_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libbinutils_2.42-4ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libbz2-dev_1.0.8-5.1ubuntu0.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libc-bin_2.39-0ubuntu8.12_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libc-dev-bin_2.39-0ubuntu8.12_amd64.deb
@@ -2084,17 +2113,17 @@
 644	vendored/paperlessngx-src/python/debs/libc6_2.39-0ubuntu8.12_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libcc1-0_14.2.0-4ubuntu2~24.04.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libcrypt-dev_1%3a4.4.36-4build1_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libctf-nobfd0_2.42-4ubuntu2.10_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libctf0_2.42-4ubuntu2.10_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libctf-nobfd0_2.42-4ubuntu2.11_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libctf0_2.42-4ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libdpkg-perl_1.22.6ubuntu6.6_all.deb
-644	vendored/paperlessngx-src/python/debs/libexpat1-dev_2.6.1-2ubuntu0.6_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libexpat1_2.6.1-2ubuntu0.6_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libexpat1-dev_2.6.1-2ubuntu0.7_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libexpat1_2.6.1-2ubuntu0.7_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libffi-dev_3.4.6-1build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libgcc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libgdbm-compat4t64_1.23-5.1build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libgdbm6t64_1.23-5.1build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libgomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libgprofng0_2.42-4ubuntu2.10_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libgprofng0_2.42-4ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libhwasan0_14.2.0-4ubuntu2~24.04.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libisl23_0.26-3build1.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libitm1_14.2.0-4ubuntu2~24.04.1_amd64.deb
@@ -2110,7 +2139,7 @@
 644	vendored/paperlessngx-src/python/debs/libquadmath0_14.2.0-4ubuntu2~24.04.1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libreadline-dev_8.2-4build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libreadline8t64_8.2-4build1_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libsframe1_2.42-4ubuntu2.10_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libsframe1_2.42-4ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libsqlite3-0_3.45.1-1ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libsqlite3-dev_3.45.1-1ubuntu2.11_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libssl-dev_3.0.13-0ubuntu3.16_amd64.deb
