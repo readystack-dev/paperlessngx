@@ -7,12 +7,12 @@
     }
   ],
   "build_method": "source-rebuild-python",
-  "chain_id": 1264,
+  "chain_id": 1367,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -31,9 +31,9 @@
     "python_version": "3.12",
     "ref": "v3.5.1",
     "repo": "https://github.com/paperless-ngx/paperless-ngx",
-    "source_date_epoch": 1795615695,
+    "source_date_epoch": 1796191660,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.5.1-CE-ubuntu24.04-r1 was cut (2026-11-25T14:08:15Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 35b0439195bb, dated 2026-11-18T05:05:28Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v3.5.1-CE-ubuntu24.04-r2 was cut (2026-12-02T06:07:40Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 35b0439195bb, dated 2026-11-18T05:05:28Z (source.commit_epoch)."
   },
   "version": "v3.5.1"
 }

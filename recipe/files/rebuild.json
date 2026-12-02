@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795615695,
-    "tree_hash": "sha256:62aa043077dde32231898dbdeee55a5ebf7c84ca283a9af1cff8ae78684b474e"
+    "source_date_epoch": 1796191660,
+    "tree_hash": "sha256:626a7425ab3800509d381fc35cd9fb025199c7d14cad0114adaafd7bb5d01464"
   },
   "probe": {
     "skip": "this image needs db, redis (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:8e54b6494f25c5daf846ece66b0867ca7b2798338f1160928bc887f6868350d4",
-    "image_manifest_digest": "sha256:31f4300b1b40fc8ac90cf5d8d4429671a324b657b022756797d28608397ee010",
-    "name": "docker.io/readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:674dcadbdb9693c81704bc999859a4c0ac427df8377a7a361945e91c62194e4c",
+    "image_manifest_digest": "sha256:a8eb534fdd0a3115237bb34c3dcc6c0902ffdd992bc21c760196aed4180a9e06",
+    "name": "docker.io/readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r2"
   }
 }
