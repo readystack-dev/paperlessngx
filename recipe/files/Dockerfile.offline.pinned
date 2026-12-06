@@ -56,7 +56,7 @@ ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
 # the set a generated kit carries (gen_dockerfile.label_lines). Written by scripts/kit_migrations.py;
 # scripts/retarget.py re-renders it with every retarget. Never edit it by hand.
 LABEL org.opencontainers.image.title="Paperless-ngx"
-LABEL org.opencontainers.image.version="v3.5.1-CE-ubuntu24.04-r2"
+LABEL org.opencontainers.image.version="v3.5.1-CE-ubuntu24.04-r3"
 LABEL org.opencontainers.image.licenses="GPL-3.0-only"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/paperlessngx"
 LABEL org.opencontainers.image.description="Paperless-ngx — the GPL-3.0 open-source document management system (Django)."

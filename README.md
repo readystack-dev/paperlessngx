@@ -6,13 +6,13 @@
 
 # Paperless-ngx: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r3`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v3.5.1-CE-ubuntu24.04-r2](https://github.com/readystack-dev/paperlessngx/releases/tag/v3.5.1-CE-ubuntu24.04-r2)
-- Image: [`docker.io/readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/paperlessngx/tags), manifest digest `sha256:a8eb534fdd0a3115237bb34c3dcc6c0902ffdd992bc21c760196aed4180a9e06`
+- Release: [v3.5.1-CE-ubuntu24.04-r3](https://github.com/readystack-dev/paperlessngx/releases/tag/v3.5.1-CE-ubuntu24.04-r3)
+- Image: [`docker.io/readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/paperlessngx/tags), manifest digest `sha256:f61d06335700b233e357a92f85721ff3483ecc4ee063154b58ad75dbb0782b13`
 - Product page: https://readystack.dev/products/paperlessngx
 - Source and build recipe: https://readystack.dev/products/paperlessngx/recipe
-- Build trail: https://readystack.dev/products/paperlessngx/trail/v3.5.1-CE-ubuntu24.04-r2
+- Build trail: https://readystack.dev/products/paperlessngx/trail/v3.5.1-CE-ubuntu24.04-r3
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=paperlessngx
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/paperless-ngx/pa
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-06 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 214 packages with copyleft licences (AGPL, GPL, LGPL, MPL), 204 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component). AGPL: fonts-urw-base35, ghostscript, jbig2dec, libgs-common, libgs10.
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`paperless`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/paperlessngx.
@@ -45,12 +45,12 @@ Paperless-ngx is distributed under its upstream licence (GPL-3.0-only); the kit 
 
 ## Download
 
-From the [v3.5.1-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/paperlessngx/releases/tag/v3.5.1-CE-ubuntu24.04-r2): `ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.tar.gz` (2.3 GB), SHA-256 `3f2d5c1e3ef27f159adc7aa926e10a645cc353963550e537ef9ae255e3a6b9e6`.
+From the [v3.5.1-CE-ubuntu24.04-r3 release](https://github.com/readystack-dev/paperlessngx/releases/tag/v3.5.1-CE-ubuntu24.04-r3): `ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.tar.gz` (2.3 GB), SHA-256 `eb839484047bd0d6452ee605c200aeaedb16497c65d32e195ff6632c6ad4a600`.
 
 GitHub limits a release file to 2 GiB, so the kit is published in 2 parts. Download them all and join them:
 
 ```sh
-cat ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.tar.gz.part-* > ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.tar.gz
+cat ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.tar.gz.part-* > ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.tar.gz
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
@@ -60,18 +60,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.rebuild.json
+  --bundle ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.rebuild.json.sigstore ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.tar.gz
-cd v3.5.1-CE-ubuntu24.04-r2
+tar -xpzf ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.tar.gz
+cd v3.5.1-CE-ubuntu24.04-r3
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
