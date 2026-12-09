@@ -1,4 +1,4 @@
-# Provenance — Paperless-ngx (`v3.5.1-CE-ubuntu24.04-r3`)
+# Provenance — Paperless-ngx (`v3.5.1-CE-ubuntu24.04-r4`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-python`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796396751` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796819370` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r3` — index digest `sha256:5c01d726b71d0061a2ee313f18126838c6007684c332d14a7d0c7f8b787f125e` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:f61d06335700b233e357a92f85721ff3483ecc4ee063154b58ad75dbb0782b13` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r4` — index digest `sha256:141334d58c82c2fb4c685aaeb7becb6d5698324447c521f9650ba7633ca5a8dc` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:7bdd8b236dc1869be850d5f577c30b00206ffeafeaca5d5f5f8d3a7c80dad9bb` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r3`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r4`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/paperlessngx/trail/v3.5.1-CE-ubuntu24.04-r3.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-paperlessngx-v3.5.1-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/paperlessngx/trail/v3.5.1-CE-ubuntu24.04-r4.
 
