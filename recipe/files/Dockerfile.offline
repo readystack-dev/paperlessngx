@@ -4,7 +4,7 @@
 # =====================================================================
 # CPython 3.12.16 COMPILED HERE, offline (--network=none), from python.org's tarball (sha256 re-checked) and
 # the vendored build debs, by the same command the vendor stage ran; linked against Ubuntu's libraries.
-FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS cpython
+FROM ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb AS cpython
 ARG SOURCE_DATE_EPOCH=1791257664
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 COPY vendored/paperlessngx-src/python/debs/ /tmp/cpython-debs/
@@ -31,7 +31,7 @@ RUN set --; for f in /tmp/cpython-debs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"
 
 # Runtime: ubuntu:24.04, digest-pinned, + the interpreter compiled above; the vendored filesystem (which no longer
 # carries an interpreter) is laid over it, then site-packages, then the app.
-FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
+FROM ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb
 ARG SOURCE_DATE_EPOCH=1791257664
 ENV LANG=C.UTF-8 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PNGX_CONTAINERIZED=1 PATH=/opt/venv/bin:$PATH PAPERLESS_OCR_LANGUAGE=eng
 COPY --from=cpython /usr/local/ /usr/local/
@@ -56,7 +56,7 @@ ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
 # the set a generated kit carries (gen_dockerfile.label_lines). Written by scripts/kit_migrations.py;
 # scripts/retarget.py re-renders it with every retarget. Never edit it by hand.
 LABEL org.opencontainers.image.title="Paperless-ngx"
-LABEL org.opencontainers.image.version="v3.5.1-CE-ubuntu24.04-r5"
+LABEL org.opencontainers.image.version="v3.5.1-CE-ubuntu24.04-r6"
 LABEL org.opencontainers.image.licenses="GPL-3.0-only"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/paperlessngx"
 LABEL org.opencontainers.image.description="Paperless-ngx — the GPL-3.0 open-source document management system (Django)."
