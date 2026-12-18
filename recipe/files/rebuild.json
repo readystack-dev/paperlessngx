@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797530522,
-    "tree_hash": "sha256:7625e7c77d8ced18ce5b9e5709f860937366118a290c536b9ebeb46530880465"
+    "source_date_epoch": 1797617070,
+    "tree_hash": "sha256:3accf9564bd3a96be582a80a491e810ee1b74313c7fa0dce33f6f02c7e9aab2f"
   },
   "probe": {
     "skip": "this image needs db, redis (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:70783ce49c440ff48c988c9ac2801fe0478744e71d22d16846f5b8a5c6ad9186",
-    "image_manifest_digest": "sha256:bb414b083d368d0f3fd54257a9ec3bc6223c4f1c5270638cf4a3e240689623cf",
-    "name": "docker.io/readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r7"
+    "config_digest": "sha256:6b90cc774b81c91882ab7f04a9b785cc40ec45eede71b909ef6611f63c391dd7",
+    "image_manifest_digest": "sha256:4b2b9a018dfa79ecad46f76cd006dde07acc3eec81ff0a5c1c9257ddf1c98bc7",
+    "name": "docker.io/readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r8"
   }
 }
