@@ -71,3 +71,4 @@ anyio>=4.14.2,<5   # CVE-2026-63374 CRITICAL (improper cert validation, <4.14.2)
 # this advisory's fix to oauthlib 4.0.1 (released 2026-10-31) on 2026-11-05, so the floor is 4.0.1 (release/cve_floor.py,
 # 2026-11-25). Ceiling: the next major.
 oauthlib>=4.0.1,<5
+transformers>=5.25.0,<6   # GHSA-p9cj-vqc4-6qf6: transformers 5.13.1 -> 5.25.0
