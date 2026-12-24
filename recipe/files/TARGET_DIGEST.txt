@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:ac2398de277b178193a7ae7e483ed4c518123fe539a0c6efd8fbba84132a66d2
-config_digest=sha256:92c21343a50a5809ef51ba9adcdc822ceb9f522a2be266a07116c8c73c7b5572
-tag=readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r9
+image_manifest_digest=sha256:264c2345f68dab443b9c21560a95bd8b9cb8aaac813c08d706f266654d49250d
+config_digest=sha256:5f317a1faa75fecbaf939f408115b876fd1304a0b23790333a931214741eae23
+tag=readystack/paperlessngx:v3.5.1-CE-ubuntu24.04-r10
 probe_port=8000
 probe_path=/accounts/login/
 probe_timeout=900
