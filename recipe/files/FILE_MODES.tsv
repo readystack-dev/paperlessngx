@@ -2116,8 +2116,8 @@
 644	vendored/paperlessngx-src/python/debs/libctf-nobfd0_2.42-4ubuntu2.12_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libctf0_2.42-4ubuntu2.12_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libdpkg-perl_1.22.6ubuntu6.7_all.deb
-644	vendored/paperlessngx-src/python/debs/libexpat1-dev_2.6.1-2ubuntu0.9_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libexpat1_2.6.1-2ubuntu0.9_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libexpat1-dev_2.6.1-2ubuntu0.10_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libexpat1_2.6.1-2ubuntu0.10_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libffi-dev_3.4.6-1build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libgcc-13-dev_13.3.0-6ubuntu2~24.04.2_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libgdbm-compat4t64_1.23-5.1build1_amd64.deb
