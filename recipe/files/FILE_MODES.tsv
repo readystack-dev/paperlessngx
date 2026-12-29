@@ -2140,8 +2140,8 @@
 644	vendored/paperlessngx-src/python/debs/libreadline-dev_8.2-4build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libreadline8t64_8.2-4build1_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libsframe1_2.42-4ubuntu2.12_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libsqlite3-0_3.45.1-1ubuntu2.12_amd64.deb
-644	vendored/paperlessngx-src/python/debs/libsqlite3-dev_3.45.1-1ubuntu2.12_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libsqlite3-0_3.45.1-1ubuntu2.15_amd64.deb
+644	vendored/paperlessngx-src/python/debs/libsqlite3-dev_3.45.1-1ubuntu2.15_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libssl-dev_3.0.13-0ubuntu3.18_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libstdc++-13-dev_13.3.0-6ubuntu2~24.04.2_amd64.deb
 644	vendored/paperlessngx-src/python/debs/libtsan2_14.2.0-4ubuntu2~24.04.2_amd64.deb
